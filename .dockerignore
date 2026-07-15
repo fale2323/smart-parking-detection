@@ -1,0 +1,12 @@
+__pycache__
+*.pyc
+*.pyo
+.git
+.gitignore
+venv/
+.env
+outputs/
+runs/
+*.jpg
+*.png
+!data/test_parking.jpg
